@@ -1,1 +1,8 @@
-{"versionCode":13,"versionName":"1.12","apkUrl":"https://github.com/5unny400/my_agent_app_releases/releases/download/v1.12/ai-chat-1.12.apk","size":4391966,"sha256":"e624c9109dcec7121f09ab10a5d17ecbe9c673a965d21c71bcd7ff2a71324185","notes":"### \u4fee\u590d\n\n- **\u4e0b\u8f7d\u5b89\u88c5\u5305\u8d85\u65f6**\uff1a\u6e05\u5355\u548c\u5b89\u88c5\u5305\u539f\u6765\u5171\u7528\u4e00\u4e2a OkHttpClient\uff0c`readTimeout` \u53ea\u6709 12 \u79d2\u30024.4MB \u7684\u5305\u5728\u56fd\u5185\u7f51\u7edc\u4e0b\u7ecf\u5e38\u5341\u51e0\u79d2\u4e0d\u5410\u6570\u636e\uff0c\u4e0b\u5230 5% \u5c31\u62a5 `timeout`\u3002\u73b0\u5728\u62c6\u6210\u4e24\u4e2a\u5ba2\u6237\u7aef\uff1a\u67e5\u6e05\u5355\u4ecd\u7136 12 \u79d2\uff08\u5361\u4f4f\u5c31\u5feb\u70b9\u653e\u5f03\uff0c\u522b\u62d6\u6162\u542f\u52a8\uff09\uff0c\u4e0b\u8f7d\u653e\u5bbd\u5230 60 \u79d2\u8bfb\u8d85\u65f6\u3001\u4e0d\u8bbe\u603b\u8d85\u65f6\n- \u4e0b\u8f7d\u5931\u8d25\u65f6\u7684\u63d0\u793a\u4ece `timeout` \u8fd9\u79cd\u539f\u6587\u6539\u6210\u300c\u4e0b\u8f7d\u8d85\u65f6\uff0c\u7f51\u7edc\u592a\u6162\uff0c\u91cd\u8bd5\u4e00\u6b21\u300d\u300c\u8fde\u4e0d\u4e0a\u670d\u52a1\u5668\uff0c\u68c0\u67e5\u7f51\u7edc\u300d"}
+{
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://github.com/5unny400/my_agent_app_releases/releases/download/v1.13/ai-chat-1.13.apk",
+  "size": 4457534,
+  "sha256": "fcbd5254935339d5b1555093c2ef7be67f8ce190fb180896ed071451483276e0",
+  "notes": 
+}
